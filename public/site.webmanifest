@@ -1,0 +1,16 @@
+{
+  "name": "Echoes of Ember",
+  "short_name": "Echoes",
+  "description": "A modern Next.js application built with TypeScript, Tailwind CSS, and Framer Motion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ef6c3a",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
