@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* Custom Color Palette - Echoes of Ember Theme */
+  --ember-50: #fef8f3;
+  --ember-100: #fdeee2;
+  --ember-200: #fbd9c0;
+  --ember-300: #f8bd8f;
+  --ember-400: #f49762;
+  --ember-500: #ef6c3a;
+  --ember-600: #e04f1f;
+  --ember-700: #ba3a17;
+  --ember-800: #943018;
+  --ember-900: #782a17;
+  --ember-950: #40140c;
+
+  --ash-50: #f6f6f7;
+  --ash-100: #e1e2e4;
+  --ash-200: #c3c5c9;
+  --ash-300: #9fa1a7;
+  --ash-400: #7e8086;
+  --ash-500: #65676e;
+  --ash-600: #53555b;
+  --ash-700: #45464c;
+  --ash-800: #3b3c41;
+  --ash-900: #343538;
+  --ash-950: #1e1f21;
+
+  --smoke-50: #f8f9fa;
+  --smoke-100: #f1f3f5;
+  --smoke-200: #e9ecef;
+  --smoke-300: #dee2e6;
+  --smoke-400: #ced4da;
+  --smoke-500: #adb5bd;
+  --smoke-600: #868e96;
+  --smoke-700: #495057;
+  --smoke-800: #343a40;
+  --smoke-900: #212529;
+
+  /* Semantic Colors */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --info: #3b82f6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Ember Palette */
+  --color-ember-50: var(--ember-50);
+  --color-ember-100: var(--ember-100);
+  --color-ember-200: var(--ember-200);
+  --color-ember-300: var(--ember-300);
+  --color-ember-400: var(--ember-400);
+  --color-ember-500: var(--ember-500);
+  --color-ember-600: var(--ember-600);
+  --color-ember-700: var(--ember-700);
+  --color-ember-800: var(--ember-800);
+  --color-ember-900: var(--ember-900);
+  --color-ember-950: var(--ember-950);
+
+  /* Ash Palette */
+  --color-ash-50: var(--ash-50);
+  --color-ash-100: var(--ash-100);
+  --color-ash-200: var(--ash-200);
+  --color-ash-300: var(--ash-300);
+  --color-ash-400: var(--ash-400);
+  --color-ash-500: var(--ash-500);
+  --color-ash-600: var(--ash-600);
+  --color-ash-700: var(--ash-700);
+  --color-ash-800: var(--ash-800);
+  --color-ash-900: var(--ash-900);
+  --color-ash-950: var(--ash-950);
+
+  /* Smoke Palette */
+  --color-smoke-50: var(--smoke-50);
+  --color-smoke-100: var(--smoke-100);
+  --color-smoke-200: var(--smoke-200);
+  --color-smoke-300: var(--smoke-300);
+  --color-smoke-400: var(--smoke-400);
+  --color-smoke-500: var(--smoke-500);
+  --color-smoke-600: var(--smoke-600);
+  --color-smoke-700: var(--smoke-700);
+  --color-smoke-800: var(--smoke-800);
+  --color-smoke-900: var(--smoke-900);
+
+  /* Semantic Colors */
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-info: var(--info);
+
+  /* Fonts */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Custom Spacing Tokens */
+  --spacing-xs: 0.25rem; /* 4px */
+  --spacing-sm: 0.5rem; /* 8px */
+  --spacing-md: 1rem; /* 16px */
+  --spacing-lg: 1.5rem; /* 24px */
+  --spacing-xl: 2rem; /* 32px */
+  --spacing-2xl: 3rem; /* 48px */
+  --spacing-3xl: 4rem; /* 64px */
+  --spacing-4xl: 6rem; /* 96px */
+  --spacing-5xl: 8rem; /* 128px */
+
+  /* Typography Tokens */
+  --font-size-xs: 0.75rem; /* 12px */
+  --font-size-sm: 0.875rem; /* 14px */
+  --font-size-base: 1rem; /* 16px */
+  --font-size-lg: 1.125rem; /* 18px */
+  --font-size-xl: 1.25rem; /* 20px */
+  --font-size-2xl: 1.5rem; /* 24px */
+  --font-size-3xl: 1.875rem; /* 30px */
+  --font-size-4xl: 2.25rem; /* 36px */
+  --font-size-5xl: 3rem; /* 48px */
+  --font-size-6xl: 3.75rem; /* 60px */
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  --line-height-loose: 2;
+
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0em;
+  --letter-spacing-wide: 0.025em;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
